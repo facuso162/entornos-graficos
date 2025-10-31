@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Ejercicio 4 - Entornos Gráficos</title>
+  </head>
+  <body
+    bgcolor="#0d1824"
+    text="#ffffff"
+    link="#00ccff"
+    vlink="#00ccff"
+    alink="#00ffff"
+  >
+    <!-- Imagen con enlace al sitio web de la Universidad -->
+    <p align="left">
+      <a href="http://www.frro.utn.edu.ar" target="_blank">
+        <img src="utn.jpg" alt="UTN-FRRO" width="50px" height="50px" /> </a
+      ><br />
+    </p>
+    <hr />
+
+    <!-- Título -->
+    <h2>
+      <b>AÑO 2008</b>
+    </h2>
+
+    <!-- Tabla de exámenes -->
+    <table border="1" width="300" cellpadding="4" cellspacing="0">
+      <tr align="center">
+        <th colspan="2">Exámenes</th>
+      </tr>
+      <tr>
+        <td>Fecha: …………………………..</td>
+        <td align="center">Aprobados<br />24/30</td>
+      </tr>
+    </table>
+
+    <!-- Lista ordenada con enlaces -->
+    <ol>
+      <li><a href="#enunciado">Enunciado del examen</a></li>
+      <li><a href="resolucion.html" target="_blank">Resolución</a></li>
+    </ol>
+
+    <!-- Formulario -->
+    <p>Puede realizar consultas completando el siguiente formulario:</p>
+
+    <form
+      action="mailto:x@x.com"
+      method="post"
+      enctype="text/plain"
+      target="_blank"
+    >
+      <table border="1" cellpadding="4" cellspacing="0">
+        <tr>
+          <td><b>e-mail:</b></td>
+          <td><input type="text" name="email" size="30" /></td>
+        </tr>
+        <tr>
+          <td><b>consulta:</b></td>
+          <td><textarea name="consulta" rows="4" cols="30"></textarea></td>
+        </tr>
+        <tr align="center">
+          <td colspan="2">
+            <input type="submit" value="ENVIAR" />
+            <input type="reset" value="BORRAR" />
+          </td>
+        </tr>
+      </table>
+    </form>
+
+    <!-- Enunciado interno -->
+    <a name="enunciado"></a>
+    <h3>Enunciado del examen</h3>
+
+    <p>
+      <b>Ejercicio 1:</b> ………………………………………..<br />
+      ………………………………………..<br /><br />
+      <b>Ejercicio 2:</b> ………………………………………..<br />
+      ………………………………………..
+    </p>
+
+    <p>
+      Para más información dirigirse a
+      <a href="mailto:contacto@xx.com">contacto@xx.com</a>
+    </p>
+  </body>
+</html>

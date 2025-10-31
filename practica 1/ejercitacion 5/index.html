@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Ejercicio 5 - Marcos</title>
+</head>
+
+<frameset rows="20%,70%,10%" border="1"> <!-- Encabezado / Cuerpo / Pie -->
+ 
+  <!-- Fila superior: encabezado + logo -->
+  <frameset cols="80%,20%">
+    <frame src="encabezado.html" name="encabezado">
+    <frame src="logo.html" name="logo">
+  </frameset>
+
+
+  <!-- Fila intermedia: menú + contenido principal -->
+  <frameset cols="25%,75%">
+    <frame src="menu.html" name="menu">
+    <frame src="principal.html" name="principal">
+  </frameset>
+
+
+  <!-- Fila inferior: pie -->
+  <frame src="pie.html" name="pie">
+
+
+</frameset>
+
+</html>
